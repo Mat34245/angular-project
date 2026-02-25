@@ -13,7 +13,6 @@ export class App {
   number2: number=0;
   znak = '';
   wynik: number|null = null;
-  // wynik:number = 0;
   
   private readonly ops: Record<string, (a:number,b:number)=> number|null>={
     '+':(a, b)=> a+b,
@@ -26,21 +25,6 @@ export class App {
     this.number2 = data.value.number2;
 
     this.wynik = this.ops[this.znak]?.(this.number1,this.number2)??null;
-    // switch (this.znak) {
-    //   case '*':
-    //     this.wynik = this.number1 * this.number2;
-    //     break;
-    //     case '/':
-    //     this.wynik = this.number1 / this.number2;
-    //     break;
-    //     case '+':
-    //     this.wynik = this.number1 + this.number2;
-    //     break;
-    //     case '-':
-    //     this.wynik = this.number1 - this.number2;
-    //     break;
-    // 
-    // }
     
     
     
